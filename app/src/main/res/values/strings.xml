@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Aurelia Concierge</string>
+    <string name="hotel_brand_name">The Grand Aurelia</string>
+    <string name="hotel_brand_subtitle">Hotel &amp; Thermal Spa • AI Concierge</string>
+
+    <!-- Navigation -->
+    <string name="nav_concierge">Live Chat</string>
+    <string name="nav_guest_demo">Personas</string>
+    <string name="nav_showcase">Showcase</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_input_placeholder">Ask about dining, spa, checkout, or local tips…</string>
+    <string name="chat_send_cd">Send message</string>
+    <string name="chat_reset_cd">Reset demonstration chat</string>
+    <string name="chat_quick_topics">Quick Hotel Questions</string>
+    <string name="chat_retry">Retry</string>
+    <string name="chat_thinking">Concierge is composing a response…</string>
+    <string name="chat_presenter_mode_label">CLIENT DEMO MODE</string>
+    <string name="chat_next_scenario">Next Scenario</string>
+    <string name="chat_exit_demo_cd">Exit presenter mode</string>
+    <string name="chat_demo_badge">FICTIONAL GUEST</string>
+    <string name="agent_status_live">AI Agent Live</string>
+    <string name="agent_status_handoff">Human Front Desk</string>
+    <string name="agent_tasks_label">Tasks (%1$d)</string>
+    <string name="agent_tasks_sheet_title">AI Agent PMS Dispatch Log</string>
+    <string name="agent_tasks_sheet_subtitle">Live hotel orders, bookings, and service tickets autonomously created during chat.</string>
+    <string name="agent_tasks_empty">No hotel tasks dispatched yet. Ask the AI Agent to book a spa treatment, order room service, extend checkout, or arrange an airport transfer.</string>
+    <string name="agent_staff_placeholder">Type a Front Desk reply as human staff…</string>
+    <string name="agent_resume_cta">Resume AI Agent</string>
+    <string name="agent_handoff_cta">Staff Takeover</string>
+
+    <!-- Persona Selection Screen -->
+    <string name="guest_screen_title">Choose Guest Persona</string>
+    <string name="guest_screen_subtitle">Select a fictional hotel guest to customize the AI Agent’s conversational tone and reservation perks.</string>
+    <string name="guest_select_persona">Fictional Guest Personas</string>
+    <string name="guest_tone_section_title">Conversational Tone</string>
+    <string name="guest_tone_section_subtitle">Auto-matched to your persona—or pick any tone to customize how the AI Agent speaks.</string>
+    <string name="guest_customize_button">Personalize Name</string>
+    <string name="guest_chat_as_cta">Start Live Chat as %1$s</string>
+    <string name="guest_pms_synced">Simulated PMS Folio</string>
+    <string name="guest_preferences_title">Guest Preferences &amp; Notes</string>
+    <string name="guest_itinerary_title">Booked Itinerary</string>
+    <string name="guest_try_prompts_title">Test This Tone Live</string>
+    <string name="guest_custom_dialog_title">Personalize Demo Customer</string>
+    <string name="guest_custom_dialog_hint">Enter a prospective client’s name so they see the concierge greet them personally.</string>
+    <string name="guest_custom_name_label">Guest Full Name</string>
+    <string name="guest_custom_note_label">Special Request or Preference</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Showcase Screen -->
+    <string name="showcase_title">Client Demonstration</string>
+    <string name="showcase_hero_badge">HOSPITALITY AI SHOWCASE</string>
+    <string name="showcase_hero_headline">24/7 Luxury Concierge, Grounded in Your Property</string>
+    <string name="showcase_hero_body">Walk prospective hotel partners through live AI scenarios tailored to a fictional guest reservation and verified property data.</string>
+    <string name="showcase_start_guided">Launch Guided Client Demo</string>
+    <string name="showcase_scenarios_title">Interactive Demo Scenarios</string>
+    <string name="showcase_scenarios_subtitle">Tap any scenario to send a live prompt and demonstrate real-time hospitality intelligence.</string>
+    <string name="showcase_knowledge_title">Property Knowledge Base</string>
+    <string name="showcase_knowledge_subtitle">Inspect the hotel policies, menus, and amenities grounding every AI answer.</string>
+    <string name="showcase_run_scenario">Try Live</string>
+
+    <!-- Appearance Studio & Platform Modes -->
+    <string name="appearance_studio_title">Brand Colors &amp; Platform Mode</string>
+    <string name="appearance_studio_subtitle">Preview how the hotel AI concierge adapts to any brand palette, iOS app, Android app, or live hotel website.</string>
+    <string name="appearance_platform_title">Preview Platform Mode</string>
+    <string name="appearance_colors_title">Hotel Brand Color Palettes</string>
+    <string name="appearance_open_cd">Open color palette and platform mode studio</string>
+    <string name="website_url_display">grandaurelia.com/ai-concierge</string>
+    <string name="ios_preview_badge">iOS Mode</string>
+    <string name="website_preview_badge">Website Mode</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_hotel_hero">Twilight view of The Grand Aurelia coastal hotel lobby and infinity terrace</string>
+    <string name="cd_penthouse_suite">Sunlit luxury harbor penthouse suite</string>
+    <string name="cd_hotel_spa">Aurelia Thermal Spa tranquil indoor stone pool</string>
+    <string name="cd_concierge_emblem">Aurelia Concierge emblem</string>
+</resources>
